@@ -1,0 +1,2 @@
+rich>=13.7.0
+publicsuffix2>=2.20191221
